@@ -17,6 +17,13 @@ export const research = {
     }
   ],
   all: [
+     {
+      date: "13 October, 2026",
+      title: "Deconstruct the Deepfake Stack",
+      description: "Launch announcement for policy report on strategic interventions to tackle the spread of NCSI in India",
+      url: "https://tattle.co.in/blog/deconstruct-the-deepfake-stack/",
+      tags: ["Announcement", "Synthetic-media", "Online-harms"],
+    },
     {
       date: "4 November, 2025",
       title:

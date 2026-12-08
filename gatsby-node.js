@@ -361,10 +361,11 @@ exports.createSchemaCustomization = ({ actions, schema }) => {
 
   createTypes([
     `
-    type MdxFrontmatter {
-      author: [Mdx] @link(by: "fields.slug")
-    }
-  `,
+  type MdxFrontmatter {
+    author: [Mdx] @link(by: "fields.slug")
+    img: File @fileByRelativePath
+  }
+`,
     // Project is linked to a project MDX node by slug. The frontmatter value is
     // normalised first, so "Uli", "uli" and "Viral Spiral" all resolve correctly.
     schema.buildObjectType({
