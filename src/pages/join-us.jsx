@@ -6,8 +6,8 @@ import { Link } from "gatsby";
 export default function JoinUs() {
   const jobs = [
     // { title: "Backend and DevOps Engineer", link: "/career/backend-engineer" },
-    { title: "Fullstack Research Engineer", link: "/career/fullstack-research-engineer" },
-    { title: "Software Engineer", link: "/career/sde1" },
+    // { title: "Fullstack Research Engineer", link: "/career/fullstack-research-engineer" },
+    // { title: "Software Engineer", link: "/career/sde1" },
   ];
 
   return (
@@ -43,9 +43,9 @@ export default function JoinUs() {
               </Box>
             </Link>
           ))}
-          {jobs.length==0?<Box margin={{top: "small"}}><Text size="small-ms" color="dark-6">No Current Openings</Text></Box>:null}
+          {jobs.length == 0 ? <Box margin={{ top: "small" }}><Text size="small-ms" color="dark-6">No Current Openings</Text></Box> : null}
         </Box>
-        
+
 
         {/* Open Application Section */}
         <Box margin={{ top: "xsmall" }}>
